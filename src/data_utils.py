@@ -6,8 +6,8 @@ def preprocess() -> list:
     """
     preprocess the data and return the needed arrays
     :return: a list of the arrays needed in the order of training images, training labels,
-     validation images, validation labels,
-      and test images and test labels
+    validation images, validation labels,
+    and test images and test labels
     """
     (X_train, y_train), (X_test, y_test) = fashion_mnist.load_data()
 
